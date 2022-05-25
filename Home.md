@@ -4,5 +4,5 @@
   * [Javascript](./Standalone-CAMO-project-using-Javascript-migration-files)
   * [Typescript](./Standalone-CAMO-project-using-Typescript-migration-files)
 * Adding CAMO to an existing project
-  * Javascript
-  * Typescript
+  * Javascript (TODO)
+  * Typescript (TODO)
