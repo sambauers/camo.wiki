@@ -1,4 +1,4 @@
-## Guides
+## Setup Guides
 
 * Setting up a standalone CAMO project from scratch
   * [Javascript](./Standalone-CAMO-project-using-Javascript-migration-files)
