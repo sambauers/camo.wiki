@@ -1,5 +1,3 @@
-# Home
-
 ## Guides
 
 * Setting up a stand-alone CAMO from scratch
