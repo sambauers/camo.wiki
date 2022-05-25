@@ -45,6 +45,12 @@ definitions:
 }
 ```
 
+### Create a `migrations` directory
+
+```sh
+$ mkdir migrations
+```
+
 ### Setup the required environment variables
 
 Create a `.env` file in the project root containing (at least):
@@ -74,12 +80,6 @@ $ pnpm migrate --list
 ```
 
 You will be asked if you want CAMO create the content type in Contentful.
-
-### Create a `migrations` directory
-
-```sh
-$ mkdir migrations
-```
 
 ### Create a local migration file
 
