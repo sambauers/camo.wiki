@@ -4,8 +4,8 @@ Using your favourite package manager:
 
 ```sh
 # Create a new project directory
-$ mkdir my-camo-js
-$ cd my-camo-js
+$ mkdir my-camo-ts
+$ cd my-camo-ts
 
 # npm
 $ npm init
