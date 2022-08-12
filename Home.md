@@ -13,6 +13,6 @@ Pretty much everything you need to know about using CAMO is in the [read me file
 
 ## Useful Contentful migration file examples
 
-* Creating a new content type (TODO)
+* [Creating a new content type with recursive parent child relationship](./Creating-a-new-content-type-with-recursive-parent-child-relationship)
 * Re-ordering fields in an existing content type (TODO)
 * Adding a slug field to an existing content type (TODO)
