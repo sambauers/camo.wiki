@@ -10,3 +10,9 @@ Pretty much everything you need to know about using CAMO is in the [read me file
 * Adding CAMO to an existing project
   * Javascript (TODO)
   * [Typescript](./Adding-CAMO-to-an-existing-project-using-Typescript-migration-files)
+
+## Useful Contentful migration file examples
+
+* Creating a new content type (TODO)
+* Re-ordering fields in an existing content type (TODO)
+* Adding a slug field to an existing content type (TODO)
