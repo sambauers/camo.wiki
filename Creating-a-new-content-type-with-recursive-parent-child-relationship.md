@@ -1,3 +1,9 @@
+This migration script will create a content type called `page`.
+
+`page` will have a short text `title`, which will be the content type's display field.
+
+`page` will also have an entry link to itself called `parentPage`. This will allow any entry to store a link to another "parent" `page` entry.
+
 ```typescript
 import type { MigrationFunction } from 'contentful-migration'
 
