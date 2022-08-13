@@ -4,6 +4,10 @@ This migration script uses the `slugify` NPM package, which can be installed wit
 $ npm install --save-dev slugify
 ```
 
+This script edits an existing content type called `page`. It creates a short text field called `slug`, with a `slugEditor` field control which sources its initial value from the `title` field when new entries are created.
+
+The script also fetches all the existing `page` entries and populates the new `slug` field for each.
+
 ```typescript
 import type { MigrationFunction } from 'contentful-migration'
 import slugify from 'slugify'
