@@ -17,7 +17,12 @@ const migrationFunction: MigrationFunction = function (migration) {
   const page = migration.editContentType('page')
 
   // add a slug field after the title field
-  page.createField('slug').type('Symbol').name('Slug')
+  page
+    .createField('slug')
+    .type('Symbol')
+    .name('Slug')
+    .required(true)
+    .validations([{ unique: true }])
   page.changeFieldControl('slug', 'builtin', 'slugEditor', {
     trackingFieldId: 'title',
   })
